@@ -23,7 +23,11 @@
 
   function switchTab(name) {
     currentTab = name;
-    tabs.forEach(t => t.classList.toggle('active', t.dataset.tab === name));
+    tabs.forEach(t => {
+      const active = t.dataset.tab === name;
+      t.classList.toggle('active', active);
+      t.setAttribute('aria-selected', String(active));
+    });
     Object.keys(views).forEach(k => views[k].classList.toggle('active', k === name));
     renderSidebar(loader.getData());
     window.dispatchEvent(new CustomEvent('tab-changed', { detail: name }));
@@ -43,7 +47,7 @@
       onData(loader.data, false);
       renderSidebar(loader.data);
     } catch (e) {
-      document.getElementById('view-system').innerHTML = '<div style="padding:40px;text-align:center;color:var(--danger)">Error loading data.<br>Run: python scripts/generate_dashboard_data.py</div>';
+      document.getElementById('view-overview').innerHTML = '<div style="padding:40px;text-align:center;color:var(--danger)">No se pudieron cargar los datos del dashboard.<br>Intenta recargar la página en unos minutos.</div>';
     }
   }
 
