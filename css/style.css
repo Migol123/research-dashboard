@@ -328,3 +328,12 @@ tbody td.truncate { max-width: 300px; white-space: nowrap; overflow: hidden; tex
 @media (prefers-reduced-motion: reduce) {
   * { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
 }
+
+/* CHAT */
+.chat-wrap { display: flex; flex-direction: column; height: 100%; padding: 16px; gap: 12px; }
+.chat-messages { flex: 1; overflow-y: auto; display: flex; flex-direction: column; gap: 10px; }
+.chat-msg { max-width: 70%; padding: 10px 14px; border-radius: var(--radius); font-size: 13px; line-height: 1.5; }
+.chat-msg.user { align-self: flex-end; background: var(--accent-soft); color: var(--text); }
+.chat-msg.assistant { align-self: flex-start; background: var(--bg-elevated); border: 1px solid var(--border-soft); }
+.chat-input-row { display: flex; gap: 8px; }
+.chat-input-row .input { flex: 1; }

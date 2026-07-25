@@ -24,6 +24,7 @@
       <button class="tab" data-tab="research" role="tab" aria-selected="false" aria-controls="view-research">Research</button>
       <button class="tab" data-tab="knowledge" role="tab" aria-selected="false" aria-controls="view-knowledge">Biblioteca</button>
       <button class="tab" data-tab="console" role="tab" aria-selected="false" aria-controls="view-console">Consola</button>
+      <button class="tab" data-tab="chat" role="tab" aria-selected="false" aria-controls="view-chat">Chat</button>
     </div>
     <div class="header-right">
       <div class="refresh-control">
@@ -73,6 +74,15 @@
           <div id="console-history"></div>
         </div>
       </div>
+      <div class="view" id="view-chat">
+        <div class="chat-wrap">
+          <div id="chat-messages" class="chat-messages"></div>
+          <div class="chat-input-row">
+            <input id="chat-input" class="input" placeholder="Pregunta algo sobre el corpus de papers...">
+            <button id="chat-send" class="btn primary">Enviar</button>
+          </div>
+        </div>
+      </div>
     </div>
   </div>
 </div>
@@ -87,5 +97,6 @@
 <script src="js/research-graph.js"></script>
 <script src="js/knowledge-table.js"></script>
 <script src="js/agent-console.js"></script>
+<script src="js/chat.js"></script>
 </body>
 </html>

@@ -11,6 +11,7 @@
     research: document.getElementById('view-research'),
     knowledge: document.getElementById('view-knowledge'),
     console: document.getElementById('view-console'),
+    chat: document.getElementById('view-chat'),
   };
   const sidebar = document.getElementById('sidebar');
   const sidebarToggle = document.getElementById('sidebar-toggle');
